@@ -1,0 +1,46 @@
+{
+  "model_name": "GradientBoosting",
+  "seed": 42,
+  "n_train_samples": 1800,
+  "feature_columns": [
+    "face_value",
+    "coupon_rate",
+    "years_to_maturity",
+    "benchmark_rate",
+    "credit_spread",
+    "liquidity_discount",
+    "recovery_rate",
+    "market_volatility",
+    "credit_rating"
+  ],
+  "selection_history": [
+    {
+      "model_name": "GradientBoosting",
+      "is_baseline": false,
+      "cv_mae": 27.105096955521383,
+      "cv_rmse": 37.97137422173275,
+      "cv_r2": 0.9889039351308502
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "is_baseline": false,
+      "cv_mae": 28.238708144173813,
+      "cv_rmse": 40.14651131381028,
+      "cv_r2": 0.9875962792510985
+    },
+    {
+      "model_name": "RandomForest",
+      "is_baseline": false,
+      "cv_mae": 29.073099804425397,
+      "cv_rmse": 41.709619028107824,
+      "cv_r2": 0.9866115961754207
+    },
+    {
+      "model_name": "RidgeBaseline",
+      "is_baseline": true,
+      "cv_mae": 39.75012392968001,
+      "cv_rmse": 55.30220826908875,
+      "cv_r2": 0.9764635312981058
+    }
+  ]
+}
